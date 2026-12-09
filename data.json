@@ -1,0 +1,34 @@
+{
+  "skills": [
+    "Networking",
+    "IPv4 & Subnetting",
+    "Cisco Packet Tracer",
+    "Linux Fundamentals",
+    "Cybersecurity Fundamentals"
+  ],
+  "posts": [
+    {
+      "title": "VLAN configuration lab",
+      "type": "Learning",
+      "status": "In progress",
+      "date": "2026-12-08",
+      "body": "Practising VLAN assignment and MAC address table verification in Cisco Packet Tracer."
+    },
+    {
+      "title": "Two-subnet routing lab",
+      "type": "Project",
+      "status": "In progress",
+      "date": "2026-12-07",
+      "body": "Practising IPv4 subnetting, router interface configuration and connectivity testing."
+    },
+    {
+      "title": "Build a small SOC home lab",
+      "type": "Idea",
+      "status": "Planned",
+      "date": "2026-12-09",
+      "body": "Project idea: learn to collect and analyse logs in an isolated practice environment."
+    }
+  ],
+  "documents": [],
+  "linkedin": ""
+}
